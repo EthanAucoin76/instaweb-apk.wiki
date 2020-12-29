@@ -11,9 +11,9 @@ downloading instaweb
 cutsomizing instaweb
 
 set it as default browser
+
 download the play store version when it comes out
+
 bookmarking websites
 
-
-
-©EthanAucoin76 2020 app made by appsgeyser link https://appsgeyser.com/login/?returl=%2Fdashboard%2Fdownload%2F
+change theme
